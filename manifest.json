@@ -1,0 +1,24 @@
+{
+  "manifest_version": 3,
+  "name": "Simple Cookie Importer",
+  "version": "1.0.0",
+  "description": "Basit cookie import eklentisi - Selenium için özel",
+  "permissions": [
+    "cookies",
+    "activeTab",
+    "storage"
+  ],
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Cookie Importer"
+  },
+  "options_page": "import.html",
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "simple-cookie-importer@selenium.local"
+    }
+  }
+}
